@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bookbaithak</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body data-page="home">
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">BOOKBAITHAK</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#authors">Author</a></li>
+        <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+        <li class="nav-item"><a class="nav-link" id="offersLink" href="index.html#offers">Offers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO: background picture ke liye images/hero.jpg rakh dein -->
+<header class="hero">
+  <div class="container">
+    <h1>Read More. Grow More.</h1>
+    <p>Business, self-help and power books, picked for ambitious readers.</p>
+    <a href="books.html" class="btn btn-brand btn-lg">Browse Books</a>
+  </div>
+</header>
+
+<!-- AUTHORS: author par click karne se uski books khul jati hain -->
+<section id="authors" class="authors">
+  <div class="container">
+    <h2 class="title">Authors</h2>
+    <div class="slider">
+      <button class="arrow" id="prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+      <div class="track" id="track">
+        <a class="author" href="books.html?q=Robert%20Greene">
+          <div class="avatar"><span>RG</span><img src="Pics/Robert.jpeg" alt="Robert Greene" onerror="this.remove()"></div>
+          <h3>Robert Greene</h3>
+        </a>
+        <a class="author" href="books.html?q=Brian%20Tracy">
+          <div class="avatar"><span>BT</span><img src="Pics/Brian tracy .jpeg" alt="Brian Tracy" onerror="this.remove()"></div>
+          <h3>Brian Tracy</h3>
+        </a>
+        <a class="author" href="books.html?q=Robert%20Kiyosaki">
+          <div class="avatar"><span>RK</span><img src="Pics/Kiyosaki.jpeg" alt="Robert Kiyosaki" onerror="this.remove()"></div>
+          <h3>Robert Kiyosaki</h3>
+        </a>
+        <a class="author" href="books.html?q=Napoleon%20Hill">
+          <div class="avatar"><span>NH</span><img src="Pics/Napolean.jpeg" alt="Napoleon Hill" onerror="this.remove()"></div>
+          <h3>Napoleon Hill</h3>
+        </a>
+        <a class="author" href="books.html?q=Paulo%20Coelho">
+          <div class="avatar"><span>PC</span><img src="Pics/paulo coelho.jpeg" alt="Paulo Coelho" onerror="this.remove()"></div>
+          <h3>Paulo Coelho</h3>
+        </a>
+        <a class="author" href="books.html?q=Dale%20Carnegie">
+          <div class="avatar"><span>DC</span><img src="Pics/Dale Carnegie.jpeg" alt="Dale Carnegie" onerror="this.remove()"></div>
+          <h3>Dale Carnegie</h3>
+        </a>
+        <a class="author" href="books.html?q=Cal%20Newport">
+          <div class="avatar"><span>CN</span><img src="Pics/cal newport.jpeg" alt="Cal Newport" onerror="this.remove()"></div>
+          <h3>Cal Newport</h3>
+        </a>
+        <a class="author" href="books.html?q=Thibaut%20Meurisse">
+          <div class="avatar"><span>TM</span><img src="Pics/Thibaut meurisse.jpeg" alt="Thibaut Meurisse" onerror="this.remove()"></div>
+          <h3>Thibaut Meurisse</h3>
+        </a>
+        <a class="author" href="books.html?q=Nick%20Trenton">
+          <div class="avatar"><span>NT</span><img src="Pics/nick .jpeg" alt="Nick Trenton" onerror="this.remove()"></div>
+          <h3>Nick Trenton</h3>
+        </a>
+             
+        <a class="author" href="books.html?q=Spencer%20Johnson">
+          <div class="avatar"><span>SJ</span><img src="Pics/spencer.jpeg" alt="Spencer Johnson" onerror="this.remove()"></div>
+          <h3>Spencer Johnson</h3>
+        </a>
+        <a class="author" href="books.html?q=Eric%20Berne">
+          <div class="avatar"><span>EB</span><img src="Pics/eric berne.jpeg" alt="Eric Berne" onerror="this.remove()"></div>
+          <h3>Eric Berne</h3>
+        </a>
+        
+        <a class="author" href="books.html?q=Thomas%20J.%20Stanley">
+          <div class="avatar"><span>TJ</span><img src="Pics/tomas.jpeg" alt="Thomas J. Stanley" onerror="this.remove()"></div>
+          <h3>Thomas J. Stanley</h3>
+        </a>
+        <a class="author" href="books.html?q=Leil%20Lowndes">
+          <div class="avatar"><span>LL</span><img src="Pics/leil lowndes.jpeg" alt="Leil Lowndes" onerror="this.remove()"></div>
+          <h3>Leil Lowndes</h3>
+        </a>
+      </div>
+      <button class="arrow" id="next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books" class="shop">
+  <div class="container">
+    <div class="d-md-flex justify-content-between align-items-end gap-3 mb-4">
+      <div>
+        <h2>Find your book</h2>
+        <div class="d-flex flex-wrap gap-2" id="filters"><a class="btn btn-chip active" href="books.html">All</a><a class="btn btn-chip" href="books.html?genre=Business">Business</a><a class="btn btn-chip" href="books.html?genre=Self-help">Self-help</a><a class="btn btn-chip" href="books.html?genre=Power">Power</a><a class="btn btn-chip" href="books.html?genre=Psychology">Psychology</a><a class="btn btn-chip" href="books.html?genre=Fiction">Fiction</a></div>
+      </div>
+      <form action="books.html" class="search-wrap mt-3 mt-md-0">
+        <input id="search" name="q" type="search" class="form-control" placeholder="Search your book" aria-label="Search your book">
+        <i class="bi bi-search"></i>
+      </form>
+    </div>
+    <div class="row g-4">
+       <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Power">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/48 law of power.jpeg" alt="48 Laws of Power" loading="lazy" onerror="this.remove()">
+            <h3>48 Laws of Power</h3>
+          </div>
+          <div class="info">
+            <p><span>Robert Greene</span><span>Power</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Self-help">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/Atomic .jpeg" alt="Atomic Habits" loading="lazy" onerror="this.remove()">
+            <h3>Atomic Habits</h3>
+          </div>
+          <div class="info">
+            <p><span>James Clear</span><span>Self-help</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Business">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/rich dad poor dad.jpeg" alt="Rich Dad Poor Dad" loading="lazy" onerror="this.remove()">
+            <h3>Rich Dad Poor Dad</h3>
+          </div>
+          <div class="info">
+            <p><span>Robert Kiyosaki</span><span>Business</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Business">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/think and grow rich.jpeg" alt="Think and Grow Rich" loading="lazy" onerror="this.remove()">
+            <h3>Think and Grow Rich</h3>
+          </div>
+          <div class="info">
+            <p><span>Napoleon Hill</span><span>Business</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Self-help">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/how to win friends and influence .jpeg" alt="How to Win Friends and Influence People" loading="lazy" onerror="this.remove()">
+            <h3>How to Win Friends and Influence People</h3>
+          </div>
+          <div class="info">
+            <p><span>Dale Carnegie</span><span>Self-help</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Self-help">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/deep work.jpeg" alt="Deep Work" loading="lazy" onerror="this.remove()">
+            <h3>Deep Work</h3>
+          </div>
+          <div class="info">
+            <p><span>Cal Newport</span><span>Self-help</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Fiction">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/al chemist.jpeg" alt="The Alchemist" loading="lazy" onerror="this.remove()">
+            <h3>The Alchemist</h3>
+          </div>
+          <div class="info">
+            <p><span>Paulo Coelho</span><span>Fiction</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 book-item" data-price="200" data-cat="Business">
+        <article class="book">
+          <div class="cover">
+            <span class="ph">Pic</span>
+            <img src="Books/the psychology .jpeg" alt="The Psychology of Money" loading="lazy" onerror="this.remove()">
+            <h3>The Psychology of Money</h3>
+          </div>
+          <div class="info">
+            <p><span>Morgan Housel</span><span>Business</span><span class="price"></span></p>
+            <button class="btn btn-buy" data-add>Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="text-center mt-5"><a href="books.html" class="see-all">SEE ALL BOOKS</a></div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers" class="offers">
+  <div class="container">
+    <h2 id="offerTitle"></h2>
+    <p id="offerSub"></p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p class="mb-1"><i class="bi bi-envelope"></i> <a href="mailto:contact.bookbaithak@gmail.com">contact.bookbaithak@gmail.com</a></p>
+    <p><i class="bi bi-telephone"></i> <a href="tel:+923390020375">+92 339 0020375</a></p>
+    <div class="social">
+      <a href="https://instagram.com/bookbaithak.pk" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.facebook.com/bookbaithak.pkk" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="https://tiktok.com/@bookbaithak.pk" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <p class="copy">© 2026 BookBaithak. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- CART -->
+<button class="cart-fab" data-bs-toggle="offcanvas" data-bs-target="#cart" aria-label="Open cart">
+  <i class="bi bi-bag"></i><span id="fabCount">0</span>
+</button>
+<div class="offcanvas offcanvas-end" id="cart" tabindex="-1" data-bs-theme="dark">
+  <div class="offcanvas-header">
+    <h2 class="m-0">Your Cart</h2>
+    <button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="cart-foot">
+      <div id="cartSave" class="small text-secondary mb-1"></div>
+      <div class="d-flex justify-content-between"><span id="cartQty">0 books</span><strong id="cartTotal">Rs. 0</strong></div>
+      <button id="waOrder" class="btn btn-wa w-100 mt-3"><i class="bi bi-whatsapp"></i> Order on WhatsApp</button>
+      <button id="clearCart" class="btn btn-link w-100 mt-1">Clear cart</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="prices.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
