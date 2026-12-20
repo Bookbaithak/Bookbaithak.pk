@@ -18,9 +18,9 @@ function keyOf(card) {
   return t === "The Dopamine Detox" ? `${t} (${a})` : t;
 }
 const priceHTML = p => p.disc > 0
-  ? `<s>${money(p.face)}</s>${money(p.final)}<span class="badge-off">-${p.disc}%</span>`
+  ? `<s>${money(p.face)}</s>${money(p.final)}`
   : money(p.face);
-
+  
 // Har card par price dikhao
 const items = document.querySelectorAll(".book-item");
 items.forEach(el => el.querySelector(".price").innerHTML = priceHTML(priceOf(keyOf(el))));
@@ -32,7 +32,7 @@ if ($("offerTitle")) {
     $("offerTitle").textContent = `${PRICING.offerName}: ${D}% off all books`;
     $("offerSub").innerHTML = PRICING.offerCode
       ? `Use code <strong>${esc(PRICING.offerCode)}</strong> at checkout.`
-      : "Discount cart mein khud lag jata hai.";
+      : "Your Next Favourite Book Is Waiting";
   } else {
     $("offers").classList.add("d-none");
     $("offersLink").parentElement.classList.add("d-none");
@@ -124,7 +124,7 @@ $("waOrder").onclick = () => {
     total += p.final * q; saved += (p.face - p.final) * q;
     return `${i + 1}. ${n} x ${q} = ${money(p.final * q)}`;
   });
-  const msg = "Assalam o Alaikum, Mujhy yeh eBook Buy Krni he :\n\n" + lines.join("\n") +
+  const msg = "Assalam o Alaikum, mujhy yeh eBook Buy Krni he :\n\n" + lines.join("\n") +
     "\n\nTotal: " + money(total) + (saved > 0 ? `\n( ${money(saved)} Discount)` : "");
   openWhatsApp(msg);
 };
