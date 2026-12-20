@@ -18,9 +18,9 @@ function keyOf(card) {
   return t === "The Dopamine Detox" ? `${t} (${a})` : t;
 }
 const priceHTML = p => p.disc > 0
-  ? `<s>${money(p.face)}</s>${money(p.final)}`
+  ? `<s>${money(p.face)}</s>${money(p.final)}<span class="badge-off">-${p.disc}%</span>`
   : money(p.face);
-  
+
 // Har card par price dikhao
 const items = document.querySelectorAll(".book-item");
 items.forEach(el => el.querySelector(".price").innerHTML = priceHTML(priceOf(keyOf(el))));
@@ -32,7 +32,7 @@ if ($("offerTitle")) {
     $("offerTitle").textContent = `${PRICING.offerName}: ${D}% off all books`;
     $("offerSub").innerHTML = PRICING.offerCode
       ? `Use code <strong>${esc(PRICING.offerCode)}</strong> at checkout.`
-      : "More Books, Less Spending.";
+      : "Discount cart mein khud lag jata hai.";
   } else {
     $("offers").classList.add("d-none");
     $("offersLink").parentElement.classList.add("d-none");
@@ -124,9 +124,33 @@ $("waOrder").onclick = () => {
     total += p.final * q; saved += (p.face - p.final) * q;
     return `${i + 1}. ${n} x ${q} = ${money(p.final * q)}`;
   });
-  const msg = "Assalam o Alaikum, main yeh kitabein Buy Krni he :\n\n" + lines.join("\n") +
-    "\n\nTotal: " + money(total) + (saved > 0 ? `\n(Discount ke sath, bachat: ${money(saved)})` : "");
-  window.location.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+  const msg = "Assalam o Alaikum, Mujhy yeh eBook Buy Krni he :\n\n" + lines.join("\n") +
+    "\n\nTotal: " + money(total) + (saved > 0 ? `\n( ${money(saved)} Discount)` : "");
+  openWhatsApp(msg);
 };
+
+// WhatsApp ko pehle app mein kholne ki koshish, na khule to wa.me
+function openWhatsApp(msg) {
+  const text = encodeURIComponent(msg);
+  const web = `https://wa.me/${WA_NUMBER}?text=${text}`;
+  const ua = navigator.userAgent;
+  if (/Android/i.test(ua)) {
+    // Android: seedha app kholta hai, app na ho to wa.me par chala jata hai
+    location.href = `intent://send/?phone=${WA_NUMBER}&text=${text}#Intent;scheme=whatsapp;S.browser_fallback_url=${encodeURIComponent(web)};end`;
+  } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    location.href = `whatsapp://send?phone=${WA_NUMBER}&text=${text}`;
+    setTimeout(() => { if (!document.hidden) location.href = web; }, 2500);
+  } else {
+    window.open(web, "_blank");   // computer par WhatsApp Web / Desktop
+  }
+}
+
+// Instagram / Facebook / TikTok ke andar khuli website par hidayat
+if (/Instagram|FBAN|FBAV|TikTok|musical_ly|Snapchat/i.test(navigator.userAgent)) {
+  const note = document.createElement("p");
+  note.className = "small text-secondary mt-2 mb-0";
+  note.textContent = "WhatsApp na khule to upar ke teen dots (⋮) se 'Open in browser' chunein, phir dobara try karein.";
+  $("waOrder").after(note);
+}
 
 renderCart();
